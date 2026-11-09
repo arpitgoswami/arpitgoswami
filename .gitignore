@@ -1,2 +1,5 @@
 # design-taste inspection output (regenerate with inspect.mjs)
 .taste-skill/shots/
+.taste-skill/inspect/
+.taste-skill/manual/
+.taste-skill/contact-sheet-view.jpg

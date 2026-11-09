@@ -3,19 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Arpit Goswami — researcher, full-stack developer, game maker</title>
-  <meta name="description" content="Portfolio of Arpit Goswami: M.Tech CSE researcher, full-stack developer and game maker in India. Seven public builds, live demos and the full archive.">
-  <meta name="theme-color" content="#18191b">
-  <meta property="og:title" content="Arpit Goswami — researcher, full-stack developer, game maker">
-  <meta property="og:description" content="Seven public builds from the archive: browser games, web apps and reinforcement-learning research.">
+  <title>Arpit Goswami | researcher, full-stack developer, game maker</title>
+  <meta name="description" content="Portfolio of Arpit Goswami: M.Tech CSE researcher, full-stack developer and game maker in India. Seven public builds across systems, games and reinforcement learning.">
+  <meta name="theme-color" content="#090807">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://arpitgoswami.github.io/arpitgoswami/">
+  <meta property="og:title" content="Arpit Goswami | researcher, full-stack developer, game maker">
+  <meta property="og:description" content="Seven public builds across systems, games and reinforcement learning. Building toward Version X by 2030.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/img/projects/verdane.jpg">
+  <meta property="og:url" content="https://arpitgoswami.github.io/arpitgoswami/">
+  <meta property="og:image" content="https://arpitgoswami.github.io/arpitgoswami/assets/img/projects/one-way-ticket-2.jpg">
   <meta property="og:image:width" content="1400">
   <meta property="og:image:height" content="787">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@arpitgoswami">
-  <meta name="twitter:creator" content="@arpitgoswami">
+  <meta name="twitter:title" content="Arpit Goswami | researcher, full-stack developer, game maker">
+  <meta name="twitter:description" content="Seven public builds across systems, games and reinforcement learning.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -25,457 +33,281 @@
     "url": "https://arpitgoswami.github.io/arpitgoswami/",
     "sameAs": [
       "https://github.com/arpitgoswami",
-      "https://arpitgoswami.me"
+      "https://arpitgoswami.github.io/verdane-game/",
+      "https://arpitgoswami.github.io/roleplay-app/"
     ],
-    "knowsAbout": ["Go", "React", "Godot", "PyTorch", "Reinforcement Learning", "System Architecture"],
-    "location": {
-      "@type": "Place",
-      "name": "India"
-    }
+    "knowsAbout": ["Go", "React", "Godot", "PyTorch", "Reinforcement Learning", "System Architecture", "Game Development"],
+    "address": { "@type": "PostalAddress", "addressCountry": "IN" }
   }
   </script>
-
-  <link rel="preconnect" href="https://api.fontshare.com">
-  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-  <link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
 </head>
-<body class="antialiased">
-  <a class="skip" href="#main" aria-label="Skip to content"><i class="fa-solid fa-arrow-down-long" aria-hidden="true"></i></a>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav flex items-center justify-between" aria-label="Site">
-    <a class="nav__mark" href="#top">Arpit Goswami</a>
-    <nav class="nav__links" aria-label="Primary">
+  <header class="site-head" data-head>
+    <a class="site-head__brand" href="#top" aria-label="Arpit Goswami, back to top">Arpit Goswami</a>
+    <nav class="site-head__nav" aria-label="Primary">
       <a href="#work">Work</a>
       <a href="#games">Games</a>
-      <a href="#stack">Stack</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="nav__action" href="https://github.com/arpitgoswami" target="_blank" rel="noopener">
-      <i class="fa-brands fa-github" aria-hidden="true"></i>
-      <span>GitHub</span>
-    </a>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
-      <i class="fa-solid fa-bars" aria-hidden="true"></i>
-      <span>Menu</span>
-    </button>
-    <div class="nav__menu" id="nav-menu" hidden>
-      <a href="#work">Work</a>
-      <a href="#games">Games</a>
-      <a href="#stack">Stack</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a href="https://github.com/arpitgoswami" target="_blank" rel="noopener">GitHub</a>
-    </div>
+    <a class="site-head__action" href="https://github.com/arpitgoswami" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    <button class="site-head__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>Menu</button>
   </header>
 
-  <main id="main" class="overflow-x-clip">
+  <div class="menu" id="menu" hidden data-menu>
+    <div class="menu__top">
+      <span class="menu__label">Arpit Goswami</span>
+      <button class="menu__close" type="button" data-menu-close>Close</button>
+    </div>
+    <nav class="menu__nav" aria-label="Menu">
+      <a href="#work"><span>Work</span><span aria-hidden="true">↘</span></a>
+      <a href="#games"><span>Games</span><span aria-hidden="true">↘</span></a>
+      <a href="#about"><span>About</span><span aria-hidden="true">↘</span></a>
+      <a href="#contact"><span>Contact</span><span aria-hidden="true">↘</span></a>
+    </nav>
+    <div class="menu__foot">
+      <a href="https://github.com/arpitgoswami" target="_blank" rel="noopener">GitHub ↗</a>
+      <span>India</span>
+    </div>
+  </div>
+
+  <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero__head">
-        <h1 class="hero__title lines" id="hero-title">
-          <span class="line"><span data-line style="--i:0">Arpit</span></span>
-          <span class="line"><span data-line style="--i:1">Goswami</span></span>
-        </h1>
-        <div class="hero__intro">
-          <p class="hero__lead" data-load style="--d:420ms">M.Tech CSE researcher, full-stack developer and game maker in India.</p>
-          <a class="button" href="#work" data-load style="--d:520ms">Open the archive</a>
-        </div>
-      </div>
+      <div class="hero__inner wrap">
+        <h1 class="hero__name" id="hero-title" data-fit><span class="hero__name-line"><span data-hero-line data-fit-line>Arpit Goswami</span></span></h1>
 
-      <div class="hero__facts grid">
-        <div>
-          <span class="hero__fact-label">Who</span>
-          <p>M.Tech CSE researcher</p>
+        <div class="hero__meta" data-hero-meta>
+          <p>Research, systems, games</p>
+          <p>India</p>
         </div>
-        <div>
-          <span class="hero__fact-label">Builds</span>
-          <p>Go, React, Godot, PyTorch</p>
-        </div>
-        <div>
-          <span class="hero__fact-label">Reach</span>
-          <p><a href="https://github.com/arpitgoswami" target="_blank" rel="noopener">github.com/arpitgoswami</a></p>
-        </div>
-      </div>
 
-      <div class="hero__strip" data-load style="--d:620ms">
-        <div class="strip__track" data-strip tabindex="0" aria-label="Selected project screenshots, scroll sideways">
-          <figure class="strip__item" data-title="Verdane">
-            <img src="assets/img/projects/verdane.jpg" alt="Verdane arcade game: a garden grid of plants facing approaching zombies." width="1400" height="787" loading="lazy" decoding="async" fetchpriority="high">
-            <figcaption>Verdane</figcaption>
-          </figure>
-          <figure class="strip__item" data-title="One Way Ticket">
-            <img src="assets/img/projects/one-way-ticket-1.jpg" alt="One Way Ticket main menu: a dark graveyard and a start-game panel." width="1400" height="787" loading="lazy" decoding="async">
-            <figcaption>One Way Ticket</figcaption>
-          </figure>
-          <figure class="strip__item" data-title="Box Surfer">
-            <img src="assets/img/projects/box-surfer-1.jpg" alt="Box Surfer: a blue box character running on a neon sky highway." width="1400" height="718" loading="lazy" decoding="async">
-            <figcaption>Box Surfer</figcaption>
-          </figure>
-          <figure class="strip__item" data-title="Tower Defense">
-            <img src="assets/img/projects/tower-defense-1.jpg" alt="Wizard's Last Tower title screen over a green field." width="1400" height="787" loading="lazy" decoding="async">
-            <figcaption>Tower Defense</figcaption>
-          </figure>
-          <figure class="strip__item" data-title="Roleplay">
-            <img src="assets/img/projects/roleplay.jpg" alt="Roleplay landing page: Talk. Roleplay. Be anyone. over a silhouetted portrait." width="1400" height="787" loading="lazy" decoding="async">
-            <figcaption>Roleplay</figcaption>
-          </figure>
-          <figure class="strip__item" data-title="Bundelkhand FM">
-            <img src="assets/img/projects/bundelkhand.jpg" alt="Bundelkhand FM website with a bus photograph and a radio player." width="1400" height="787" loading="lazy" decoding="async">
-            <figcaption>Bundelkhand FM</figcaption>
-          </figure>
-          <figure class="strip__item" data-title="Weather">
-            <img src="assets/img/projects/weather-1.jpg" alt="Weather app illustration: a rabbit with an umbrella in the rain, 25 degrees." width="1400" height="612" loading="lazy" decoding="async">
-            <figcaption>Weather</figcaption>
+        <div class="hero__body">
+          <div class="hero__copy">
+            <p class="hero__lead" data-hero-copy>M.Tech CSE researcher, full-stack developer and game maker in India.</p>
+            <p class="hero__note" data-hero-copy>Building toward Version X by 2030.</p>
+            <div class="hero__actions" data-hero-copy>
+              <a class="button" href="#work">See the work</a>
+              <a class="text-link" href="https://arpitgoswami.github.io/verdane-game/" target="_blank" rel="noopener">Play Verdane <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <figure class="hero__media" data-hero-media>
+            <div class="hero__media-frame">
+              <img src="assets/img/projects/one-way-ticket-2.jpg" alt="One Way Ticket gameplay: a red graveyard under a dark sky." width="1400" height="787" fetchpriority="high" decoding="async">
+            </div>
+            <figcaption>One Way Ticket <span>Godot 4.3</span></figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="section work" id="work" aria-labelledby="work-title">
-      <div class="work__rail">
-        <h2 id="work-title" data-reveal>The archive</h2>
-        <p data-reveal style="--d:60ms">Seven builds from the public repos. Filter by discipline, then open the live one.</p>
-        <div class="work__filters flex flex-wrap" role="group" aria-label="Filter projects" data-reveal style="--d:120ms">
-          <button class="filter is-active" type="button" data-filter="all" data-label="all seven" aria-pressed="true">All <span>7</span></button>
-          <button class="filter" type="button" data-filter="games" data-label="the games" aria-pressed="false">Games <span>3</span></button>
-          <button class="filter" type="button" data-filter="web" data-label="the web builds" aria-pressed="false">Web <span>3</span></button>
-          <button class="filter" type="button" data-filter="research" data-label="the research build" aria-pressed="false">Research <span>1</span></button>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span>Research</span><i></i><span>Systems</span><i></i><span>Games</span><i></i><span>Version X</span><i></i>
         </div>
-        <p class="work__count" data-count aria-live="polite">Showing all seven</p>
-        <a class="button work__all" href="https://github.com/arpitgoswami?tab=repositories" target="_blank" rel="noopener" data-reveal style="--d:180ms">View all 40 on GitHub <i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <div class="ticker__group">
+          <span>Research</span><i></i><span>Systems</span><i></i><span>Games</span><i></i><span>Version X</span><i></i>
+        </div>
+      </div>
+    </div>
+
+    <section class="work section" id="work" aria-labelledby="work-title">
+      <div class="work__head">
+        <h2 class="work__title" id="work-title" data-split>Selected work</h2>
+        <p class="work__intro">Seven public builds. The frame changes as you move through them.</p>
       </div>
 
-      <div class="work__list flex flex-col">
-        <article class="project" data-discipline="games" data-reveal>
-          <div class="project__strip">
-            <figure><img src="assets/img/projects/verdane.jpg" alt="Verdane: the garden lane with plants and zombies." width="1400" height="787" loading="lazy"></figure>
-            <figure><img src="assets/img/projects/verdane.jpg" alt="Verdane: a closer crop of the garden grid." width="1400" height="787" loading="lazy" style="object-position: 22% 50%"></figure>
-            <figure><img src="assets/img/projects/verdane.jpg" alt="Verdane: the right side of the play field." width="1400" height="787" loading="lazy" style="object-position: 82% 50%"></figure>
+      <div class="work__index">
+        <div class="work__stage" aria-hidden="true" data-work-stage>
+          <div class="work__frame">
+            <img src="assets/img/projects/verdane.jpg" alt="" width="1400" height="787" data-work-image decoding="async">
+            <span class="work__scrim"></span>
           </div>
-          <div class="project__meta">
-            <h3><a href="https://arpitgoswami.github.io/verdane-game/" target="_blank" rel="noopener">Verdane</a></h3>
-            <span class="project__desc">Browser arcade</span>
-            <span class="project__year">2026</span>
-          </div>
-          <p class="project__note">A plants-versus-zombies arcade rebuilt for the browser. <strong>Role:</strong> sole developer. <strong>Stack:</strong> Godot 4.3, HTML5 export. <strong>Result:</strong> 60 FPS in-browser tower defense with wave scaling and local highscores.</p>
-          <a href="https://arpitgoswami.github.io/verdane-game/" target="_blank" rel="noopener">Play <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-          <a href="https://github.com/arpitgoswami/verdane-game" target="_blank" rel="noopener">Code <i class="fa-brands fa-github" aria-hidden="true"></i></a>
-        </article>
+        </div>
 
-        <article class="project" data-discipline="games" data-reveal>
-          <div class="project__strip">
-            <figure><img src="assets/img/projects/one-way-ticket-1.jpg" alt="One Way Ticket: the main menu in a dark graveyard." width="1400" height="787" loading="lazy"></figure>
-            <figure><img src="assets/img/projects/one-way-ticket-2.jpg" alt="One Way Ticket: first-person gameplay in the graveyard." width="1400" height="787" loading="lazy"></figure>
-            <figure><img src="assets/img/projects/one-way-ticket-1.jpg" alt="One Way Ticket: a crop of the start menu." width="1400" height="787" loading="lazy" style="object-position: 72% 50%"></figure>
-          </div>
-          <div class="project__meta">
-            <h3><a href="https://github.com/arpitgoswami/one-way-ticket-game" target="_blank" rel="noopener">One Way Ticket</a></h3>
-            <span class="project__desc">First-person survival</span>
-            <span class="project__year">2025</span>
-          </div>
-          <p class="project__note">A Godot 4.3 graveyard shooter with waves, bosses and saved highscores.
-            <a href="https://github.com/arpitgoswami/one-way-ticket-game" target="_blank" rel="noopener">Code <i class="fa-brands fa-github" aria-hidden="true"></i></a>
-          </p>
-        </article>
-
-        <article class="project" data-discipline="games" data-reveal>
-          <div class="project__strip">
-            <figure><img src="assets/img/projects/box-surfer-1.jpg" alt="Box Surfer: the neon sky highway." width="1400" height="718" loading="lazy"></figure>
-            <figure><img src="assets/img/projects/box-surfer-2.jpg" alt="Box Surfer: the title menu over the neon highway." width="1400" height="718" loading="lazy"></figure>
-            <figure><img src="assets/img/projects/box-surfer-1.jpg" alt="Box Surfer: a crop of the lane and pickups." width="1400" height="718" loading="lazy" style="object-position: 30% 50%"></figure>
-          </div>
-          <div class="project__meta">
-            <h3><a href="https://github.com/arpitgoswami/box-surfer-game" target="_blank" rel="noopener">Box Surfer</a></h3>
-            <span class="project__desc">Neon endless runner</span>
-            <span class="project__year">2024</span>
-          </div>
-          <p class="project__note">A 3D lane-runner on a neon sky highway, built with Godot 4.3.
-            <a href="https://github.com/arpitgoswami/box-surfer-game" target="_blank" rel="noopener">Code <i class="fa-brands fa-github" aria-hidden="true"></i></a>
-          </p>
-        </article>
-
-        <article class="project" data-discipline="research" data-reveal>
-          <div class="project__strip">
-            <figure><img src="assets/img/projects/healthcare-triage.png" alt="Healthcare Triage repository card: a custom reinforcement-learning environment for emergency-room prioritisation." width="1200" height="600" loading="lazy" style="object-position: 0% 50%"></figure>
-            <figure><img src="assets/img/projects/triage-flow.svg" alt="Diagram of the triage environment: symptoms and vitals feed an agent that routes patients to urgent, standard or low priority." width="1200" height="800" loading="lazy"></figure>
-            <figure><img src="assets/img/projects/healthcare-triage.png" alt="Healthcare Triage: a crop of the repository description." width="1200" height="600" loading="lazy" style="object-position: 82% 50%"></figure>
-          </div>
-          <div class="project__meta">
-            <h3><a href="https://github.com/arpitgoswami/healthcare-triage" target="_blank" rel="noopener">Healthcare Triage</a></h3>
-            <span class="project__desc">RL for emergency rooms</span>
-            <span class="project__year">2026</span>
-          </div>
-          <p class="project__note">A reinforcement-learning environment that prioritises ER patients, built for the Meta PyTorch OpenEnv Hackathon. <strong>Role:</strong> sole developer. <strong>Stack:</strong> Python, PyTorch, Gymnasium. <strong>Result:</strong> custom ER triage environment with symptom-vital state space and PPO agent routing patients to urgent, standard, or low priority.</p>
-          <a href="https://github.com/arpitgoswami/healthcare-triage" target="_blank" rel="noopener">Code <i class="fa-brands fa-github" aria-hidden="true"></i></a>
-        </article>
-
-        <article class="project" data-discipline="web" data-reveal>
-          <div class="project__strip">
-            <figure><img src="assets/img/projects/roleplay.jpg" alt="Roleplay: the landing page with a silhouetted portrait." width="1400" height="787" loading="lazy"></figure>
-            <figure><img src="assets/img/projects/roleplay.jpg" alt="Roleplay: a crop of the headline and call to action." width="1400" height="787" loading="lazy" style="object-position: 20% 50%"></figure>
-            <figure><img src="assets/img/projects/roleplay.jpg" alt="Roleplay: a crop of the dark portrait." width="1400" height="787" loading="lazy" style="object-position: 82% 50%"></figure>
-          </div>
-          <div class="project__meta">
-            <h3><a href="https://arpitgoswami.github.io/roleplay-app/" target="_blank" rel="noopener">Roleplay</a></h3>
-            <span class="project__desc">Story and character chat</span>
-            <span class="project__year">2026</span>
-          </div>
-          <p class="project__note">A browser platform for characters, storylines and real-time chat. <strong>Role:</strong> sole developer. <strong>Stack:</strong> React, Node.js, WebSockets. <strong>Result:</strong> real-time character chat with persistent storylines and multiple concurrent rooms.</p>
-          <a href="https://arpitgoswami.github.io/roleplay-app/" target="_blank" rel="noopener">Play <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-          <a href="https://github.com/arpitgoswami/roleplay-app" target="_blank" rel="noopener">Code <i class="fa-brands fa-github" aria-hidden="true"></i></a>
-        </article>
-
-        <article class="project" data-discipline="web" data-reveal>
-          <div class="project__strip">
-            <figure><img src="assets/img/projects/bundelkhand.jpg" alt="Bundelkhand FM: the site header with a bus photograph." width="1400" height="787" loading="lazy"></figure>
-            <figure><img src="assets/img/projects/bundelkhand.jpg" alt="Bundelkhand FM: a crop of the radio player." width="1400" height="787" loading="lazy" style="object-position: 60% 30%"></figure>
-            <figure><img src="assets/img/projects/bundelkhand.jpg" alt="Bundelkhand FM: a crop of the road and bus." width="1400" height="787" loading="lazy" style="object-position: 20% 70%"></figure>
-          </div>
-          <div class="project__meta">
-            <h3><a href="https://arpitgoswami.github.io/bundelkhand-fm-app/" target="_blank" rel="noopener">Bundelkhand FM</a></h3>
-            <span class="project__desc">Regional radio, online</span>
-            <span class="project__year">2026</span>
-          </div>
-          <p class="project__note">Live radio streams and on-demand audio for the Bundelkhand region.
-            <a href="https://arpitgoswami.github.io/bundelkhand-fm-app/" target="_blank" rel="noopener">Play <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-            <a href="https://github.com/arpitgoswami/bundelkhand-fm-app" target="_blank" rel="noopener">Code <i class="fa-brands fa-github" aria-hidden="true"></i></a>
-          </p>
-        </article>
-
-        <article class="project" data-discipline="web" data-reveal>
-          <div class="project__strip">
-            <figure><img src="assets/img/projects/weather-1.jpg" alt="Weather app: a rainy illustrated scene with a rabbit and an umbrella." width="1400" height="612" loading="lazy"></figure>
-            <figure><img src="assets/img/projects/weather-2.jpg" alt="Weather app: the dark forecast panel with a room photograph." width="1400" height="670" loading="lazy"></figure>
-            <figure><img src="assets/img/projects/weather-1.jpg" alt="Weather app: a crop of the illustrated scene." width="1400" height="612" loading="lazy" style="object-position: 75% 50%"></figure>
-          </div>
-          <div class="project__meta">
-            <h3><a href="https://arpitgoswami.github.io/weather-app/" target="_blank" rel="noopener">Weather</a></h3>
-            <span class="project__desc">Forecast, no clutter</span>
-            <span class="project__year">2026</span>
-          </div>
-          <p class="project__note">City search with current, hourly and daily forecasts.
-            <a href="https://arpitgoswami.github.io/weather-app/" target="_blank" rel="noopener">Play <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-            <a href="https://github.com/arpitgoswami/weather-app" target="_blank" rel="noopener">Code <i class="fa-brands fa-github" aria-hidden="true"></i></a>
-          </p>
-        </article>
+        <ol class="work__list">
+          <li><h3 class="work__name"><a href="https://arpitgoswami.github.io/verdane-game/" target="_blank" rel="noopener" data-project="verdane" data-kind="Browser arcade" data-year="2026" data-image="assets/img/projects/verdane.jpg">Verdane<span class="sr-only">, browser arcade, 2026, opens in a new tab</span></a></h3></li>
+          <li><h3 class="work__name"><a href="https://github.com/arpitgoswami/one-way-ticket-game" target="_blank" rel="noopener" data-project="one-way-ticket" data-kind="First-person survival" data-year="2025" data-image="assets/img/projects/one-way-ticket-2.jpg">One Way Ticket<span class="sr-only">, first-person survival game, 2025, opens in a new tab</span></a></h3></li>
+          <li><h3 class="work__name"><a href="https://github.com/arpitgoswami/box-surfer-game" target="_blank" rel="noopener" data-project="box-surfer" data-kind="Neon endless runner" data-year="2024" data-image="assets/img/projects/box-surfer-2.jpg">Box Surfer<span class="sr-only">, neon endless runner, 2024, opens in a new tab</span></a></h3></li>
+          <li><h3 class="work__name"><a href="https://github.com/arpitgoswami/healthcare-triage" target="_blank" rel="noopener" data-project="healthcare-triage" data-kind="RL for emergency rooms" data-year="2026" data-image="assets/img/projects/healthcare-triage.png">Healthcare Triage<span class="sr-only">, reinforcement learning research, 2026, opens in a new tab</span></a></h3></li>
+          <li><h3 class="work__name"><a href="https://arpitgoswami.github.io/roleplay-app/" target="_blank" rel="noopener" data-project="roleplay" data-kind="Character chat" data-year="2026" data-image="assets/img/projects/roleplay.jpg">Roleplay<span class="sr-only">, character chat platform, 2026, opens in a new tab</span></a></h3></li>
+          <li><h3 class="work__name"><a href="https://arpitgoswami.github.io/bundelkhand-fm-app/" target="_blank" rel="noopener" data-project="bundelkhand-fm" data-kind="Regional radio" data-year="2026" data-image="assets/img/projects/bundelkhand.jpg">Bundelkhand FM<span class="sr-only">, regional radio platform, 2026, opens in a new tab</span></a></h3></li>
+          <li><h3 class="work__name"><a href="https://arpitgoswami.github.io/weather-app/" target="_blank" rel="noopener" data-project="weather" data-kind="City forecasts" data-year="2026" data-image="assets/img/projects/weather-1.jpg">Weather<span class="sr-only">, city forecast app, 2026, opens in a new tab</span></a></h3></li>
+        </ol>
       </div>
+
+      <p class="work__hint">Names open the live build where one exists; otherwise the code.</p>
     </section>
 
-    <section class="section showcase" id="games" aria-labelledby="games-title">
-      <div class="mosaic" data-reveal>
-        <div class="mosaic__tile mosaic__tile--head" style="--col:0;--row:0">
-          <h2 id="games-title">Play the games</h2>
-        </div>
-        <figure class="mosaic__mobile">
-          <img src="assets/img/projects/verdane.jpg" alt="Verdane gameplay: plants on a garden grid facing approaching zombies." width="1400" height="787" loading="lazy">
-        </figure>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:1;--row:0" aria-hidden="true"><span class="mosaic__piece" style="--col:1;--row:0"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:2;--row:0" aria-hidden="true"><span class="mosaic__piece" style="--col:2;--row:0"></span></div>
-        <div class="mosaic__tile mosaic__tile--fact" style="--col:3;--row:0">
-          <p>Verdane runs in the browser</p>
-        </div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:4;--row:0" aria-hidden="true"><span class="mosaic__piece" style="--col:4;--row:0"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:5;--row:0" aria-hidden="true"><span class="mosaic__piece" style="--col:5;--row:0"></span></div>
-
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:0;--row:1" aria-hidden="true"><span class="mosaic__piece" style="--col:0;--row:1"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:1;--row:1" aria-hidden="true"><span class="mosaic__piece" style="--col:1;--row:1"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:2;--row:1" aria-hidden="true"><span class="mosaic__piece" style="--col:2;--row:1"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:3;--row:1" aria-hidden="true"><span class="mosaic__piece" style="--col:3;--row:1"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:4;--row:1" aria-hidden="true"><span class="mosaic__piece" style="--col:4;--row:1"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:5;--row:1" aria-hidden="true"><span class="mosaic__piece" style="--col:5;--row:1"></span></div>
-
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:0;--row:2" aria-hidden="true"><span class="mosaic__piece" style="--col:0;--row:2"></span></div>
-        <div class="mosaic__tile mosaic__tile--fact" style="--col:1;--row:2">
-          <p>One Way Ticket is Godot 4.3</p>
-        </div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:2;--row:2" aria-hidden="true"><span class="mosaic__piece" style="--col:2;--row:2"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:3;--row:2" aria-hidden="true"><span class="mosaic__piece" style="--col:3;--row:2"></span></div>
-        <div class="mosaic__tile mosaic__tile--fact" style="--col:4;--row:2">
-          <p>Box Surfer is a neon endless runner</p>
-        </div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:5;--row:2" aria-hidden="true"><span class="mosaic__piece" style="--col:5;--row:2"></span></div>
-
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:0;--row:3" aria-hidden="true"><span class="mosaic__piece" style="--col:0;--row:3"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:1;--row:3" aria-hidden="true"><span class="mosaic__piece" style="--col:1;--row:3"></span></div>
-        <a class="mosaic__tile mosaic__tile--action" style="--col:2;--row:3" href="https://arpitgoswami.github.io/verdane-game/" target="_blank" rel="noopener">
-          <span>Play Verdane</span>
-          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+    <section class="games section" id="games" aria-labelledby="games-title">
+      <div class="games__media shutter" data-reveal>
+        <a href="https://arpitgoswami.github.io/verdane-game/" target="_blank" rel="noopener" aria-label="Play Verdane in a new tab">
+          <img src="assets/img/projects/verdane.jpg" alt="Verdane gameplay: a garden lane of plants and approaching zombies." width="1400" height="787" loading="lazy" decoding="async">
         </a>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:3;--row:3" aria-hidden="true"><span class="mosaic__piece" style="--col:3;--row:3"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:4;--row:3" aria-hidden="true"><span class="mosaic__piece" style="--col:4;--row:3"></span></div>
-        <div class="mosaic__tile mosaic__tile--photo" style="--col:5;--row:3" aria-hidden="true"><span class="mosaic__piece" style="--col:5;--row:3"></span></div>
+        <p class="games__caption">Verdane <span>Browser build</span></p>
       </div>
 
-      <p class="showcase__note" data-reveal>Verdane runs in your browser. One Way Ticket and Box Surfer ship as Godot builds.</p>
-    </section>
+      <div class="games__copy">
+        <h2 class="games__title" id="games-title" data-reveal data-split>Play the games</h2>
+        <p class="games__lead" data-reveal>Three builds, three kinds of play. Verdane runs in the browser; the other two ship as Godot projects.</p>
 
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <div class="about__grid">
-        <div class="about__facts">
-          <h2 id="about-title" data-reveal>About</h2>
-          <dl data-reveal style="--d:80ms">
-            <div><dt>Place</dt><dd>India</dd></div>
-            <div><dt>Since</dt><dd>2020</dd></div>
-            <div><dt>Reach</dt><dd><a href="https://github.com/arpitgoswami" target="_blank" rel="noopener">GitHub</a></dd></div>
-          </dl>
-        </div>
-        <div class="about__copy">
-          <p class="about__statement" data-reveal><img class="about__portrait" src="assets/img/arpit.jpg" alt="Portrait of Arpit Goswami" width="413" height="413" loading="lazy" decoding="async"><strong>Arpit Goswami</strong> is an M.Tech CSE researcher, full-stack developer, and game maker based in India. He builds Go and React systems, ships Godot games in the browser, and trains reinforcement-learning agents for problems worth solving.</p>
-          <p class="about__more" data-reveal style="--d:80ms">Forty public repositories, one daily habit: ship, then sharpen. Research spans RL environments, federated learning, and LLMs. Currently working toward Version X by 2030. Open to collaborations on system architecture, game dev, and full-stack web projects.</p>
-        </div>
+        <ul class="games__list">
+          <li data-reveal><a href="https://arpitgoswami.github.io/verdane-game/" target="_blank" rel="noopener"><span class="games__name">Verdane</span><span class="games__desc">Tower defence in a browser</span><span class="games__go">Play <span aria-hidden="true">↗</span></span></a></li>
+          <li data-reveal><a href="https://github.com/arpitgoswami/one-way-ticket-game" target="_blank" rel="noopener"><span class="games__name">One Way Ticket</span><span class="games__desc">Graveyard survival, waves and bosses</span><span class="games__go">Code <span aria-hidden="true">↗</span></span></a></li>
+          <li data-reveal><a href="https://github.com/arpitgoswami/box-surfer-game" target="_blank" rel="noopener"><span class="games__name">Box Surfer</span><span class="games__desc">A neon lane runner at speed</span><span class="games__go">Code <span aria-hidden="true">↗</span></span></a></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section stack" id="stack" aria-labelledby="stack-title">
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="about__side">
+        <h2 class="about__title" id="about-title" data-reveal data-split>About</h2>
+        <dl class="about__facts" data-reveal>
+          <div><dt>Based in</dt><dd>India</dd></div>
+          <div><dt>Focus</dt><dd>Research, systems, games</dd></div>
+          <div><dt>Next</dt><dd>Version X, 2030</dd></div>
+        </dl>
+      </div>
+
+      <div class="about__text">
+        <p class="about__statement" data-reveal>Builds the system, ships the game, trains the agent.</p>
+        <div class="about__body" data-reveal>
+          <p>Arpit Goswami is an M.Tech CSE researcher and full-stack developer in India. He builds Go and React systems, makes Godot games, and works on reinforcement learning when the problem has a real edge.</p>
+          <p>Forty public repositories, one daily habit: ship, then sharpen. Ask him about system architecture, game development, or early morning runs.</p>
+        </div>
+
+        <div class="about__stills" role="group" aria-label="Recent builds">
+          <figure data-reveal>
+            <a href="https://arpitgoswami.github.io/roleplay-app/" target="_blank" rel="noopener">
+              <img src="assets/img/projects/roleplay.jpg" alt="Roleplay app: a character chat interface with a story panel." width="1400" height="787" loading="lazy" decoding="async">
+            </a>
+            <figcaption><span>Roleplay</span><span>Character chat</span></figcaption>
+          </figure>
+          <figure data-reveal>
+            <a href="https://github.com/arpitgoswami/healthcare-triage" target="_blank" rel="noopener">
+              <img src="assets/img/projects/healthcare-triage.png" alt="Healthcare Triage: a reinforcement learning dashboard for emergency room flow." width="1200" height="600" loading="lazy" decoding="async">
+            </a>
+            <figcaption><span>Healthcare Triage</span><span>Research</span></figcaption>
+          </figure>
+          <figure data-reveal>
+            <a href="https://arpitgoswami.github.io/bundelkhand-fm-app/" target="_blank" rel="noopener">
+              <img src="assets/img/projects/bundelkhand.jpg" alt="Bundelkhand FM: a regional radio site with illustrated travel artwork." width="1400" height="787" loading="lazy" decoding="async">
+            </a>
+            <figcaption><span>Bundelkhand FM</span><span>Regional radio</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="stack section" id="stack" aria-labelledby="stack-title">
       <div class="stack__intro">
-        <h2 id="stack-title" data-reveal>The stack</h2>
-        <p data-reveal style="--d:60ms">The tools that show up across the repos, grouped by where they do the work.</p>
+        <h2 class="stack__title" id="stack-title" data-reveal data-split>Tools</h2>
+        <p data-reveal>The tools that show up across the work, grouped by where they do it.</p>
       </div>
-      <div class="stack__list grid">
-        <div class="stack__group" data-reveal>
-          <h3>Languages</h3>
-          <ul>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-solid fa-microchip"></i></span>C</span><span class="stack__value">Systems</span><span class="stack__level">Familiar</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-solid fa-microchip"></i></span>C++</span><span class="stack__value">Systems</span><span class="stack__level">Working</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-java"></i></span>Java</span><span class="stack__value">Apps</span><span class="stack__level">Familiar</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-js"></i></span>JavaScript</span><span class="stack__value">Web</span><span class="stack__level">Working</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-python"></i></span>Python</span><span class="stack__value">AI</span><span class="stack__level">Working</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-golang"></i></span>Go</span><span class="stack__value">Backend</span><span class="stack__level">Primary</span></li>
-          </ul>
-        </div>
-        <div class="stack__group" data-reveal style="--d:60ms">
-          <h3>Frontend</h3>
-          <ul>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-html5"></i></span>HTML5</span><span class="stack__value">Markup</span><span class="stack__level">Primary</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-css3-alt"></i></span>CSS3</span><span class="stack__value">Styling</span><span class="stack__level">Primary</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-react"></i></span>React</span><span class="stack__value">UI</span><span class="stack__level">Primary</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-solid fa-n"></i></span>Next.js</span><span class="stack__value">Web</span><span class="stack__level">Working</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-solid fa-wind"></i></span>Tailwind CSS</span><span class="stack__value">UI</span><span class="stack__level">Working</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-bootstrap"></i></span>Bootstrap</span><span class="stack__value">UI</span><span class="stack__level">Familiar</span></li>
-          </ul>
-        </div>
-        <div class="stack__group" data-reveal style="--d:120ms">
-          <h3>Backend &amp; cloud</h3>
-          <ul>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-node-js"></i></span>Node.js</span><span class="stack__value">Server</span><span class="stack__level">Working</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-python"></i></span>Django</span><span class="stack__value">Server</span><span class="stack__level">Working</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-google"></i></span>Google Cloud</span><span class="stack__value">Cloud</span><span class="stack__level">Familiar</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-digital-ocean"></i></span>DigitalOcean</span><span class="stack__value">Hosting</span><span class="stack__level">Working</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-linux"></i></span>Linux</span><span class="stack__value">Systems</span><span class="stack__level">Working</span></li>
-          </ul>
-        </div>
-        <div class="stack__group" data-reveal style="--d:180ms">
-          <h3>Games &amp; 3D</h3>
-          <ul>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-brands fa-unity"></i></span>Unity</span><span class="stack__value">Games</span><span class="stack__level">Familiar</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-solid fa-robot"></i></span>Godot</span><span class="stack__value">Games</span><span class="stack__level">Primary</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></span>Three.js</span><span class="stack__value">3D</span><span class="stack__level">Familiar</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></span>Blender</span><span class="stack__value">3D</span><span class="stack__level">Familiar</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-solid fa-pen-nib"></i></span>Illustrator</span><span class="stack__value">Design</span><span class="stack__level">Familiar</span></li>
-            <li><span class="stack__name"><span class="stack__icon" aria-hidden="true"><i class="fa-solid fa-palette"></i></span>Canva</span><span class="stack__value">Design</span><span class="stack__level">Familiar</span></li>
-          </ul>
-        </div>
+
+      <div class="stack__list" data-reveal>
+        <details open>
+          <summary><span>Languages</span><span class="stack__mark" aria-hidden="true"></span></summary>
+          <div class="stack__panel">
+            <ul><li><span>Go</span><span>Backend</span></li><li><span>Python</span><span>AI, research</span></li><li><span>JavaScript</span><span>Web</span></li><li><span>Java</span><span>Apps</span></li><li><span>C</span><span>Systems</span></li><li><span>C++</span><span>Systems</span></li></ul>
+          </div>
+        </details>
+        <details>
+          <summary><span>Frontend</span><span class="stack__mark" aria-hidden="true"></span></summary>
+          <div class="stack__panel">
+            <ul><li><span>React</span><span>UI</span></li><li><span>Next.js</span><span>Web</span></li><li><span>HTML</span><span>Markup</span></li><li><span>CSS</span><span>Styling</span></li><li><span>Tailwind CSS</span><span>UI</span></li><li><span>Bootstrap</span><span>UI</span></li></ul>
+          </div>
+        </details>
+        <details>
+          <summary><span>Backend and cloud</span><span class="stack__mark" aria-hidden="true"></span></summary>
+          <div class="stack__panel">
+            <ul><li><span>Node.js</span><span>Server</span></li><li><span>Django</span><span>Server</span></li><li><span>Google Cloud</span><span>Cloud</span></li><li><span>DigitalOcean</span><span>Hosting</span></li><li><span>Linux</span><span>Systems</span></li></ul>
+          </div>
+        </details>
+        <details>
+          <summary><span>Games and 3D</span><span class="stack__mark" aria-hidden="true"></span></summary>
+          <div class="stack__panel">
+            <ul><li><span>Godot</span><span>Games</span></li><li><span>Unity</span><span>Games</span></li><li><span>Three.js</span><span>3D</span></li><li><span>Blender</span><span>3D</span></li><li><span>Illustrator</span><span>Design</span></li><li><span>Canva</span><span>Design</span></li></ul>
+          </div>
+        </details>
       </div>
     </section>
 
-    <section class="section stats" id="stats" aria-labelledby="stats-title">
+    <section class="stats section" id="record" aria-labelledby="stats-title">
       <div class="stats__head">
-        <h2 id="stats-title"><span class="soft">The archive,</span><br>counted.</h2>
+        <h2 class="stats__title" id="stats-title" data-reveal data-split>The build record</h2>
       </div>
-      <div class="stats__figures">
-        <div class="stat" data-reveal>
-          <span class="stat__num" data-roll data-stat="repos">40</span>
-          <p class="stat__caption">public repositories on GitHub</p>
-        </div>
-        <div class="stat" data-reveal style="--d:60ms">
-          <span class="stat__num" data-roll data-stat="stars">13</span>
-          <p class="stat__caption">stars across projects</p>
-        </div>
-        <div class="stat" data-reveal style="--d:120ms">
-          <span class="stat__num" data-roll>5</span>
-          <p class="stat__caption">games built and shipped</p>
-        </div>
-        <div class="stat" data-reveal style="--d:180ms">
-          <span class="stat__num" data-roll data-stat="since">2020</span>
-          <p class="stat__caption">first repository published</p>
-        </div>
-      </div>
+
+      <dl class="stats__grid">
+        <div data-reveal><dt>40</dt><dd>public repositories on GitHub</dd></div>
+        <div data-reveal><dt>7</dt><dd>selected builds on this page</dd></div>
+        <div data-reveal><dt>2020</dt><dd>first public repository</dd></div>
+        <div data-reveal><dt>2030</dt><dd>the target for Version X</dd></div>
+      </dl>
+
+      <p class="stats__note" data-reveal>Counted from GitHub in November 2026.</p>
     </section>
 
-    <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact__strip" aria-hidden="true">
-        <figure><img src="assets/img/projects/time.jpg" alt="" width="1400" height="787" loading="lazy" decoding="async"></figure>
-        <figure><img src="assets/img/projects/password.jpg" alt="" width="1400" height="637" loading="lazy" decoding="async"></figure>
-        <figure><img src="assets/img/projects/pollinations.jpg" alt="" width="1400" height="787" loading="lazy" decoding="async"></figure>
-        <figure><img src="assets/img/projects/weather-2.jpg" alt="" width="1400" height="670" loading="lazy" decoding="async"></figure>
-        <figure><img src="assets/img/projects/roleplay.jpg" alt="" width="1400" height="787" loading="lazy" decoding="async"></figure>
-        <figure><img src="assets/img/projects/bundelkhand.jpg" alt="" width="1400" height="787" loading="lazy" decoding="async"></figure>
-      </div>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__inner wrap">
+        <div class="contact__top">
+          <h2 class="contact__title" id="contact-title" data-reveal data-split>Let’s build something.</h2>
+          <p class="contact__lead" data-reveal>Code, games, research. The full archive is on GitHub.</p>
+        </div>
 
-      <h2 id="contact-title" data-reveal>Let's build something</h2>
+        <a class="contact__link" href="https://github.com/arpitgoswami" target="_blank" rel="noopener" data-reveal data-fit>
+          <span data-fit-line>github.com/</span><span data-fit-line>arpitgoswami</span>
+        </a>
 
-      <div class="contact__bar grid" data-reveal style="--d:60ms">
-        <a class="contact__cell" href="https://github.com/arpitgoswami" target="_blank" rel="noopener">
-          <span class="contact__label">GitHub</span>
-          <span class="contact__value">github.com/arpitgoswami</span>
-        </a>
-        <a class="contact__cell" href="https://arpitgoswami.me" target="_blank" rel="noopener">
-          <span class="contact__label">Website</span>
-          <span class="contact__value">arpitgoswami.me</span>
-        </a>
-        <a class="contact__cell" href="mailto:hello@arpitgoswami.me" target="_blank" rel="noopener">
-          <span class="contact__label">Email</span>
-          <span class="contact__value">hello@arpitgoswami.me</span>
-        </a>
-        <a class="contact__cell contact__cell--accent" href="https://arpitgoswami.github.io/verdane-game/" target="_blank" rel="noopener">
-          <span class="contact__label">Play Verdane</span>
-          <span class="contact__value">Runs in your browser</span>
-        </a>
-      </div>
-
-      <div class="contact__small" data-reveal style="--d:120ms">
-        <p>Code, commits, and the full archive.</p>
-        <p>No form, no funnel. Open the thing you want to see.</p>
+        <div class="contact__foot" data-reveal>
+          <p>Open the thing you want to see.</p>
+          <nav aria-label="Elsewhere">
+            <a href="https://github.com/arpitgoswami" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://arpitgoswami.github.io/verdane-game/" target="_blank" rel="noopener">Play Verdane <span aria-hidden="true">↗</span></a>
+            <a href="https://arpitgoswami.github.io/roleplay-app/" target="_blank" rel="noopener">Roleplay <span aria-hidden="true">↗</span></a>
+          </nav>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="footer__tiles grid">
-      <div class="footer__tile footer__tile--statement">
-        <p>M.Tech CSE researcher and full-stack developer in India. Building toward Version X by 2030.</p>
-        <p class="footer__legal">© 2026 Arpit Goswami</p>
+    <div class="footer__inner wrap">
+      <p class="footer__name" data-fit><span data-fit-line>Arpit Goswami</span></p>
+
+      <div class="footer__grid">
+        <div class="footer__reach">
+          <p>Find me</p>
+          <a href="https://github.com/arpitgoswami" target="_blank" rel="noopener">github.com/arpitgoswami</a>
+        </div>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#work">Work</a>
+          <a href="#games">Games</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer__place">
+          <p>Based in</p>
+          <span>India</span>
+        </div>
+        <div class="footer__next">
+          <p>Next</p>
+          <span>Version X by 2030</span>
+        </div>
       </div>
-      <nav class="footer__tile footer__tile--nav" aria-label="Footer">
-        <a href="#work">Work</a>
-        <a href="#games">Games</a>
-        <a href="#stack">Stack</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="footer__tile footer__tile--time">
-        <span class="footer__label">India</span>
-        <time id="local-time" datetime="">IST</time>
+
+      <div class="footer__bottom">
+        <p>© 2026 Arpit Goswami</p>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
       </div>
-      <div class="footer__tile footer__tile--link">
-        <a href="https://github.com/arpitgoswami" target="_blank" rel="noopener">github.com/arpitgoswami</a>
-      </div>
-      <div class="footer__tile footer__tile--wordmark">
-        <span>Arpit Goswami</span>
-      </div>
-      <a class="footer__tile footer__tile--accent" href="https://github.com/arpitgoswami" target="_blank" rel="noopener">
-        <span>Open GitHub</span>
-        <svg class="footer__arrow" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true">
-          <path d="M5 19 19 5M9 5h10v10"/>
-        </svg>
-      </a>
     </div>
   </footer>
-
-  <script src="assets/js/main.js"></script>
 </body>
 </html>

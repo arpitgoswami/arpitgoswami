@@ -1,282 +1,323 @@
 /* =========================================================
-   Arpit Goswami — interaction layer
-   Nav, hero proof strip, archive filters, reveals,
-   rolling figures, GitHub figures, IST clock.
+   Arpit Goswami / signal / monument
+   Vanilla control layer + GSAP ScrollTrigger + Lenis
    ========================================================= */
 
 (() => {
-  'use strict';
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hasGsap = Boolean(window.gsap);
+  const hasScrollTrigger = Boolean(window.ScrollTrigger);
+  let lenis = null;
 
-  const doc = document;
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const hasIO = 'IntersectionObserver' in window;
+  /* ---------- header state ---------- */
+  const head = document.querySelector('[data-head]');
+  const updateHead = () => {
+    if (!head) return;
+    head.classList.toggle('is-scrolled', window.scrollY > 12);
+  };
+  updateHead();
+  window.addEventListener('scroll', updateHead, { passive: true });
 
-  /* ---------- navigation ---------- */
+  /* ---------- menu ---------- */
+  const menu = document.querySelector('[data-menu]');
+  const menuToggle = document.querySelector('[data-menu-toggle]');
+  const menuClose = document.querySelector('[data-menu-close]');
+  let menuReturnFocus = null;
 
-  const navToggle = doc.querySelector('.nav__toggle');
-  const navMenu = doc.getElementById('nav-menu');
+  const focusable = () => {
+    if (!menu) return [];
+    return [...menu.querySelectorAll('a[href], button:not([disabled])')].filter((el) => el.offsetParent !== null);
+  };
 
-  if (navToggle && navMenu) {
-    const setOpen = (open) => {
-      navToggle.setAttribute('aria-expanded', String(open));
-      navMenu.hidden = !open;
-      const icon = navToggle.querySelector('i');
-      if (icon) icon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
-    };
+  const setMenu = (open) => {
+    if (!menu || !menuToggle) return;
+    menu.hidden = !open;
+    menuToggle.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (lenis) open ? lenis.stop() : lenis.start();
 
-    navToggle.addEventListener('click', () => setOpen(navMenu.hidden));
-
-    navMenu.addEventListener('click', (event) => {
-      if (event.target.closest('a')) setOpen(false);
-    });
-
-    doc.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && !navMenu.hidden) {
-        setOpen(false);
-        navToggle.focus();
-      }
-    });
-
-    window.addEventListener('resize', () => {
-      if (window.innerWidth > 820 && !navMenu.hidden) setOpen(false);
-    });
-  }
-
-  /* ---------- hero proof strip ---------- */
-
-  const strip = doc.querySelector('[data-strip]');
-
-  if (strip) {
-    const items = Array.from(strip.querySelectorAll('.strip__item'));
-    let ticking = false;
-
-    const light = () => {
-      const box = strip.getBoundingClientRect();
-      const middle = box.left + box.width / 2;
-      let lit = null;
-      let shortest = Infinity;
-
-      items.forEach((item) => {
-        const rect = item.getBoundingClientRect();
-        const distance = Math.abs(rect.left + rect.width / 2 - middle);
-        if (distance < shortest) {
-          shortest = distance;
-          lit = item;
-        }
-      });
-
-      items.forEach((item) => item.classList.toggle('is-lit', item === lit));
-      ticking = false;
-    };
-
-    const queue = () => {
-      if (ticking) return;
-      ticking = true;
-      window.requestAnimationFrame(light);
-    };
-
-    strip.addEventListener('scroll', queue, { passive: true });
-    window.addEventListener('resize', queue);
-
-    strip.scrollLeft = 0;
-    light();
-    window.addEventListener('load', light, { once: true });
-  }
-
-  /* ---------- archive filters ---------- */
-
-  const filterButtons = Array.from(doc.querySelectorAll('[data-filter]'));
-  const projects = Array.from(doc.querySelectorAll('.project'));
-  const countLabel = doc.querySelector('[data-count]');
-
-  if (filterButtons.length && projects.length) {
-    const nouns = {
-      games: 'games',
-      web: 'web builds',
-      research: 'research build'
-    };
-
-    const applyFilter = (filter, button) => {
-      filterButtons.forEach((candidate) => {
-        const active = candidate === button;
-        candidate.classList.toggle('is-active', active);
-        candidate.setAttribute('aria-pressed', String(active));
-      });
-
-      let shown = 0;
-
-      projects.forEach((project) => {
-        const visible = filter === 'all' || project.dataset.discipline === filter;
-        project.hidden = !visible;
-        if (visible) shown += 1;
-      });
-
-      if (countLabel) {
-        countLabel.textContent = filter === 'all'
-          ? 'Showing all seven'
-          : `Showing ${shown} ${nouns[filter] || 'builds'}`;
-      }
-    };
-
-    filterButtons.forEach((button) => {
-      button.addEventListener('click', () => applyFilter(button.dataset.filter, button));
-    });
-  }
-
-  /* ---------- scroll reveals ---------- */
-
-  const revealItems = Array.from(doc.querySelectorAll('[data-reveal]'));
-
-  if (revealItems.length) {
-    if (reduceMotion.matches || !hasIO) {
-      revealItems.forEach((item) => item.classList.add('is-in'));
-    } else {
-      const revealer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add('is-in');
-          revealer.unobserve(entry.target);
-        });
-      }, {
-        rootMargin: '0px 0px -12% 0px',
-        threshold: 0.08
-      });
-
-      revealItems.forEach((item) => revealer.observe(item));
+    if (open) {
+      menuReturnFocus = document.activeElement && document.activeElement !== document.body
+        ? document.activeElement
+        : menuToggle;
+      const first = focusable()[0];
+      if (first) first.focus();
+    } else if (menuReturnFocus) {
+      menuReturnFocus.focus();
+      menuReturnFocus = null;
     }
-  }
+  };
 
-  /* ---------- figures ---------- */
+  menuToggle?.addEventListener('click', () => setMenu(true));
+  menuClose?.addEventListener('click', () => setMenu(false));
+  menu?.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener('click', () => setMenu(false));
+  });
 
-  const rollItems = Array.from(doc.querySelectorAll('[data-roll]'));
-
-  const countTo = (element, target) => {
-    const raw = String(target);
-    element.dataset.value = raw;
-
-    const numeric = Number(raw);
-    const isYear = numeric >= 1900 && numeric <= 2100;
-
-    if (reduceMotion.matches || !Number.isFinite(numeric) || isYear) {
-      element.textContent = raw;
+  document.addEventListener('keydown', (event) => {
+    if (!menu || menu.hidden) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      setMenu(false);
       return;
     }
+    if (event.key !== 'Tab') return;
+    const items = focusable();
+    if (!items.length) return;
+    const first = items[0];
+    const last = items[items.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
 
-    const duration = 900;
-    const start = performance.now();
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 800 && menu && !menu.hidden) setMenu(false);
+  });
 
-    const frame = (now) => {
-      const progress = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      element.textContent = String(Math.round(numeric * eased));
-      if (progress < 1) window.requestAnimationFrame(frame);
-      else element.textContent = raw;
-    };
+  /* ---------- smooth scroll and anchors ---------- */
+  if (hasGsap && !reduce) {
+    if (hasScrollTrigger) window.gsap.registerPlugin(window.ScrollTrigger);
+    if (window.Lenis) {
+      lenis = new window.Lenis({
+        duration: 1.05,
+        smoothWheel: true,
+        smoothTouch: false,
+        wheelMultiplier: 0.9,
+      });
+      if (hasScrollTrigger) lenis.on('scroll', window.ScrollTrigger.update);
+      window.gsap.ticker.add((time) => lenis.raf(time * 1000));
+      window.gsap.ticker.lagSmoothing(0);
+    }
+  }
 
-    window.requestAnimationFrame(frame);
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const id = link.getAttribute('href');
+      if (!id || id === '#') return;
+      const target = document.querySelector(id);
+      if (!target) return;
+      event.preventDefault();
+      if (menu && !menu.hidden) setMenu(false);
+      const offset = -88;
+
+      if (lenis) {
+        lenis.scrollTo(target, { offset, duration: 1.15 });
+      } else {
+        const top = target.getBoundingClientRect().top + window.scrollY + offset;
+        window.scrollTo({ top, behavior: reduce ? 'auto' : 'smooth' });
+      }
+
+      if (history.pushState) history.pushState(null, '', id);
+      if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+      target.focus({ preventScroll: true });
+    });
+  });
+
+  /* ---------- fit the monument names to the frame ---------- */
+  const fitTargets = [...document.querySelectorAll('[data-fit]')];
+  let fitFrame = 0;
+  const fitType = () => {
+    fitTargets.forEach((root) => {
+      const lines = [...root.querySelectorAll('[data-fit-line]')];
+      if (!lines.length) return;
+      root.style.fontSize = '';
+      const available = root.clientWidth;
+      if (!available) return;
+      const base = parseFloat(window.getComputedStyle(root).fontSize);
+      let widest = 0;
+      lines.forEach((line) => {
+        widest = Math.max(widest, line.getBoundingClientRect().width);
+      });
+      if (!widest) return;
+      const next = base * (available / widest) * 0.998;
+      root.style.fontSize = `${next}px`;
+    });
   };
+  const scheduleFit = () => {
+    window.cancelAnimationFrame(fitFrame);
+    fitFrame = window.requestAnimationFrame(fitType);
+  };
+  fitType();
+  if (document.fonts?.ready) document.fonts.ready.then(fitType);
+  window.addEventListener('load', fitType);
+  window.addEventListener('resize', scheduleFit, { passive: true });
+  if ('ResizeObserver' in window) {
+    const fitObserver = new ResizeObserver(scheduleFit);
+    fitTargets.forEach((root) => fitObserver.observe(root.parentElement || root));
+  }
 
-  if (rollItems.length) {
-    if (reduceMotion.matches || !hasIO) {
-      rollItems.forEach((element) => {
-        element.dataset.value = (element.textContent || '0').trim();
+  /* ---------- active project / held frame ---------- */
+  const projectLinks = [...document.querySelectorAll('[data-project]')];
+  const workImage = document.querySelector('[data-work-image]');
+  let activeProject = null;
+
+  const preloadProjects = () => {
+    projectLinks.forEach((link) => {
+      const src = link.dataset.image;
+      if (!src) return;
+      const image = new Image();
+      image.src = src;
+    });
+  };
+  if ('requestIdleCallback' in window) {
+    window.requestIdleCallback(preloadProjects, { timeout: 2500 });
+  } else {
+    window.setTimeout(preloadProjects, 900);
+  }
+
+  const setProject = (link) => {
+    if (!link || link === activeProject) return;
+    activeProject = link;
+    projectLinks.forEach((item) => item.classList.toggle('is-active', item === link));
+
+    const nextSource = link.dataset.image;
+    if (!workImage || !nextSource || workImage.getAttribute('src') === nextSource) return;
+
+    if (hasGsap && !reduce) {
+      window.gsap.killTweensOf(workImage);
+      window.gsap.to(workImage, {
+        opacity: 0,
+        duration: 0.16,
+        ease: 'power1.out',
+        onComplete: () => {
+          workImage.src = nextSource;
+          window.gsap.to(workImage, { opacity: 1, duration: 0.36, ease: 'power2.out' });
+        },
       });
     } else {
-      const counter = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const element = entry.target;
-          const target = (element.dataset.value || element.textContent || '0').trim();
-          countTo(element, target);
-          counter.unobserve(element);
-        });
-      }, { threshold: 0.35 });
+      workImage.src = nextSource;
+    }
+  };
 
-      rollItems.forEach((element) => {
-        element.dataset.value = (element.textContent || '0').trim();
-        counter.observe(element);
+  projectLinks.forEach((link) => {
+    link.addEventListener('pointerenter', () => setProject(link));
+    link.addEventListener('focus', () => setProject(link));
+  });
+
+  let workTick = false;
+  const updateProjectOnScroll = () => {
+    if (workTick) return;
+    workTick = true;
+    window.requestAnimationFrame(() => {
+      const middle = window.innerHeight / 2;
+      let closest = null;
+      let distance = Infinity;
+      projectLinks.forEach((link) => {
+        const box = link.getBoundingClientRect();
+        if (box.bottom < 0 || box.top > window.innerHeight) return;
+        const centre = box.top + box.height / 2;
+        const nextDistance = Math.abs(centre - middle);
+        if (nextDistance < distance) {
+          distance = nextDistance;
+          closest = link;
+        }
       });
-    }
-  }
-
-  /* ---------- live GitHub figures ---------- */
-
-  const statElements = {
-    repos: doc.querySelector('[data-stat="repos"]'),
-    stars: doc.querySelector('[data-stat="stars"]'),
-    since: doc.querySelector('[data-stat="since"]')
+      if (closest) setProject(closest);
+      workTick = false;
+    });
   };
+  window.addEventListener('scroll', updateProjectOnScroll, { passive: true });
+  if (projectLinks.length) setProject(projectLinks[0]);
 
-  const updateStat = (element, value) => {
-    if (!element || value === null || value === undefined) return;
+  /* ---------- split section headings ---------- */
+  const splitHeading = (heading) => {
+    if (!heading || heading.dataset.splitDone === 'true') return [];
+    const source = heading.textContent.trim().replace(/\s+/g, ' ');
+    if (!source) return [];
 
-    const next = String(value);
-    if (element.dataset.value === next) return;
+    heading.setAttribute('aria-label', source);
+    heading.textContent = '';
 
-    const revealed = element.closest('.stat')?.classList.contains('is-in');
-    if (revealed && !reduceMotion.matches && hasIO) countTo(element, next);
-    else {
-      element.dataset.value = next;
-      element.textContent = next;
-    }
-  };
-
-  const loadGitHubFigures = async () => {
-    if (!statElements.repos && !statElements.stars && !statElements.since) return;
-
-    const controller = new AbortController();
-    const timeout = window.setTimeout(() => controller.abort(), 7000);
-    const headers = { Accept: 'application/vnd.github+json' };
-
-    try {
-      const [userResponse, reposResponse] = await Promise.all([
-        fetch('https://api.github.com/users/arpitgoswami', { signal: controller.signal, headers }),
-        fetch('https://api.github.com/users/arpitgoswami/repos?per_page=100&sort=created&direction=asc', { signal: controller.signal, headers })
-      ]);
-
-      if (!userResponse.ok || !reposResponse.ok) return;
-
-      const [user, repos] = await Promise.all([userResponse.json(), reposResponse.json()]);
-      if (!Array.isArray(repos)) return;
-
-      const stars = repos.reduce((total, repo) => total + (repo.stargazers_count || 0), 0);
-      const firstYear = repos
-        .map((repo) => (repo.created_at ? new Date(repo.created_at).getFullYear() : null))
-        .filter((year) => Number.isFinite(year) && year > 2000)
-        .sort((a, b) => a - b)[0];
-
-      updateStat(statElements.repos, user.public_repos ?? repos.length);
-      updateStat(statElements.stars, stars);
-      if (firstYear) updateStat(statElements.since, firstYear);
-    } catch (error) {
-      /* Build-time figures stay in place. */
-    } finally {
-      window.clearTimeout(timeout);
-    }
-  };
-
-  loadGitHubFigures();
-
-  /* ---------- IST clock ---------- */
-
-  const clock = doc.getElementById('local-time');
-
-  if (clock) {
-    const time = new Intl.DateTimeFormat('en-GB', {
-      timeZone: 'Asia/Kolkata',
-      hour: '2-digit',
-      minute: '2-digit',
-      second: '2-digit',
-      hourCycle: 'h23'
+    const words = source.split(' ');
+    words.forEach((word, index) => {
+      const outer = document.createElement('span');
+      outer.className = 'split-word';
+      outer.setAttribute('aria-hidden', 'true');
+      const inner = document.createElement('span');
+      inner.className = 'split-word__inner';
+      inner.textContent = word;
+      outer.appendChild(inner);
+      heading.appendChild(outer);
+      if (index < words.length - 1) heading.appendChild(document.createTextNode(' '));
     });
 
-    const tick = () => {
-      const now = new Date();
-      clock.textContent = `IST ${time.format(now)}`;
-      clock.setAttribute('datetime', now.toISOString());
-    };
+    heading.dataset.splitDone = 'true';
+    return [...heading.querySelectorAll('.split-word__inner')];
+  };
 
-    tick();
-    window.setInterval(tick, 1000);
+  /* ---------- scroll reveals ---------- */
+  const revealItems = [...document.querySelectorAll('[data-reveal]')];
+  const splitHeadings = [...document.querySelectorAll('[data-split]')];
+
+  if (hasGsap && hasScrollTrigger && !reduce) {
+    const gsap = window.gsap;
+    window.ScrollTrigger.config({ once: true });
+
+    splitHeadings.forEach((heading) => {
+      const words = splitHeading(heading);
+      if (!words.length) return;
+      gsap.from(words, {
+        yPercent: 110,
+        duration: 0.9,
+        ease: 'power4.out',
+        stagger: 0.055,
+        scrollTrigger: {
+          trigger: heading,
+          start: 'top 86%',
+          once: true,
+        },
+      });
+    });
+
+    revealItems.forEach((item) => {
+      if (splitHeadings.includes(item)) return;
+      if (item.classList.contains('shutter')) {
+        gsap.fromTo(
+          item,
+          { clipPath: 'inset(0 0 100% 0)' },
+          {
+            clipPath: 'inset(0 0 0% 0)',
+            duration: 1.15,
+            ease: 'power3.inOut',
+            scrollTrigger: { trigger: item, start: 'top 84%', once: true },
+          }
+        );
+        const image = item.querySelector('img');
+        if (image) {
+          gsap.fromTo(
+            image,
+            { scale: 1.08 },
+            {
+              scale: 1,
+              duration: 1.4,
+              ease: 'power3.out',
+              scrollTrigger: { trigger: item, start: 'top 84%', once: true },
+            }
+          );
+        }
+      } else {
+        gsap.from(item, {
+          y: 22,
+          opacity: 0,
+          duration: 0.8,
+          ease: 'power3.out',
+          scrollTrigger: { trigger: item, start: 'top 88%', once: true },
+        });
+      }
+    });
+
+    window.addEventListener('load', () => window.ScrollTrigger.refresh());
+    if (document.fonts?.ready) document.fonts.ready.then(() => window.ScrollTrigger.refresh());
   }
+
+  /* ---------- cleanup hooks for future sections ---------- */
+  window.addEventListener('pagehide', () => {
+    if (lenis) lenis.destroy();
+    if (hasScrollTrigger) window.ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
+  });
 })();
