@@ -1,3 +1,5 @@
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/4089a23d-47b5-42e6-9110-b3b29e7bf793" />
+
 <h1 align="center">Hi 👋, I'm Arpit Goswami</h1>
 <h3 align="center">M.Tech CSE Researcher · Full-Stack Developer (Go / React) · AI & Game Developer</h3>
 
