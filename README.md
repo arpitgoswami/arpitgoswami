@@ -1,21 +1,16 @@
-<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/4089a23d-47b5-42e6-9110-b3b29e7bf793" />
-
-<h1 align="center">Hi 👋, I'm Arpit Goswami</h1>
-<h3 align="center">M.Tech CSE Researcher · Full-Stack Developer (Go / React) · AI & Game Developer</h3>
-
 <p align="center">
-  I build reliable backends, useful web apps, RL research prototypes, and playable games.<br/>
-  <sub>
-    <a href="https://arpitgoswami.me">arpitgoswami.me</a> ·
-    <a href="https://github.com/search?q=author%3Aarpitgoswami++is%3Apr+is%3Amerged&type=pullrequests">Merged pull requests ↗</a> ·
-    <a href="https://github.com/arpitgoswami?tab=repositories">All repositories ↗</a>
-  </sub>
+  <img width="2172" height="724" alt="Arpit Goswami — M.Tech CSE Researcher · Full-Stack Developer · AI & Game Developer" src="https://github.com/user-attachments/assets/4089a23d-47b5-42e6-9110-b3b29e7bf793" />
 </p>
 
+<h1 align="center">Hi 👋, I'm Arpit Goswami</h1>
+<h3 align="center">M.Tech CSE Researcher · Full-Stack Developer (Go / React) · AI &amp; Game Developer</h3>
+
+<p align="center"><b>I build reliable backends, useful web apps, RL research prototypes, and playable games.</b></p>
+
 <p align="center">
-  <img alt="Core stack" src="https://img.shields.io/badge/Go%20·%20TypeScript%20·%20Python%20·%20Rust-3fb950?style=flat-square">
-  <img alt="Open source contributor" src="https://img.shields.io/badge/Open%20source-contributor-58a6ff?style=flat-square">
-  <img alt="Location" src="https://img.shields.io/badge/India-8957e5?style=flat-square">
+  <a href="https://arpitgoswami.me"><img alt="Website" src="https://img.shields.io/badge/🌐_arpitgoswami.me-2ea043?style=for-the-badge"></a>
+  <a href="https://github.com/search?q=author%3Aarpitgoswami++is%3Apr+is%3Amerged&type=pullrequests"><img alt="Merged pull requests" src="https://img.shields.io/badge/77%2B_merged_PRs-58a6ff?style=for-the-badge"></a>
+  <a href="https://github.com/arpitgoswami?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/48_repositories-8957e5?style=for-the-badge"></a>
 </p>
 
 ---
@@ -30,9 +25,9 @@ In open source I specialise in **focused, reviewable PRs**: unit/protocol tests,
 - **[env-saaf #572](https://github.com/abhi478jeetur-rgb/env-saaf/pull/572)** — fixed type validation so a default value whose shape its type cannot hold is rejected.
 - **[flisk-cli #143](https://github.com/flisk-sh/flisk-cli/pull/143)** — documented the read-only tool count and guarded both counts with a test.
 
-> 77+ PRs merged all-time · 35 merged Nov–Dec 2026 · 40+ in my own repos (games/UI/projects), the rest in external projects.
+> **77 merged PRs all-time · 35 merged Nov–Dec 2026** — 40+ in my own repos (games/UI/projects), the rest in external projects.
 
-**Currently learning:** LLMs and agents, Federated Learning, Web3.
+**Currently learning:** LLMs and agents · Federated Learning · Web3
 
 ---
 
@@ -48,15 +43,15 @@ Image, PDF, data, text and dev utilities that run entirely in the browser. No lo
 
 ### 🎮 NES Core — emulator in Rust
 Independent open-source NES/Famicom emulator with an egui desktop UI and a wgpu-backed renderer.
-· [Live demo](https://arpitgoswami.github.io/nes-core/) · [Code](https://github.com/arpitgoswami/nes-core) · Rust, egui, wgpu
+· [Live demo](https://arpitgoswami.github.io/nes-core/) · [Code](https://github.com/arpitgoswami/nes-core) · Rust · egui · wgpu
 
 ### 🗜️ Archive App
 Minimal cross-platform archive manager for Windows, macOS and Linux.
-· [Code](https://github.com/arpitgoswami/archive-app) · Tauri 2, TypeScript, Rust
+· [Code](https://github.com/arpitgoswami/archive-app) · Tauri 2 · TypeScript · Rust
 
 ### 🏥 Healthcare Triage
 Reinforcement-learning environment for prioritising emergency-room patients. Built for the Meta PyTorch OpenEnv Hackathon.
-· [Code](https://github.com/arpitgoswami/healthcare-triage) · Python, PyTorch, Gymnasium
+· [Code](https://github.com/arpitgoswami/healthcare-triage) · Python · PyTorch · Gymnasium
 
 ### 🧟 Verdane
 Single-player, Plants-vs-Zombies-style browser tower-defence game with a clean, responsive interface.
