@@ -42,9 +42,8 @@ I am very passionate about:
 ### GitHub Stats 👨‍💻
 
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=arpitgoswami&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=2ea043&hide_border=true&show_icons=true&count_private=false" />
-  <img height="170" alt="Streak stats" src="https://streak-stats.demolab.com/?user=arpitgoswami&theme=transparent&hide_border=true&ring=2ea043&fire=e3b341&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
-  <img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpitgoswami&theme=transparent&title_color=58a6ff&text_color=c9d1d9&hide_border=true&layout=compact" />
+  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=arpitgoswami&theme=tokyonight&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&border_radius=6" />
+  <img height="150" alt="Streak stats" src="https://streak-stats.demolab.com/?user=arpitgoswami&theme=tokyonight&hide_border=true&border_radius=6" />
 </p>
 
 ### Skills 🌱
