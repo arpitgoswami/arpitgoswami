@@ -7,8 +7,6 @@
 
 ### Namaste 🙏
 
-<img width="100%" style="border-radius:24px" alt="side image" src="https://github.com/user-attachments/assets/66a54c9c-aebd-4f55-9e57-3834470d3996" />
-
 I'm [**Arpit Goswami**](https://arpitgoswami.me), an enthusiastic **M.Tech CSE researcher and full-stack developer** from India 🇮🇳<br>
 
 I work across **Go and Node.js backends**, **React/TypeScript frontends**, **PyTorch/Gymnasium research**, and **Godot/browser games**.<br>
@@ -25,7 +23,7 @@ I am very passionate about:
 - AI, Reinforcement Learning 🤖 & LLM Agents 🧠
 - Game Development 🎮 & Creative Coding ✨
 
-<br clear="right"/>
+<img width="100%" style="border-radius:24px" alt="side image" src="https://github.com/user-attachments/assets/66a54c9c-aebd-4f55-9e57-3834470d3996" />
 
 ### Present Status
 
