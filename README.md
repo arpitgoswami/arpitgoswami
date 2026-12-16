@@ -1,8 +1,3 @@
-<!-- Top divider -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea043,100:58a6ff&height=90&section=header" alt="divider" width="100%" />
-</p>
-
 <!-- Banner (your own image) -->
 <p align="center">
   <img width="100%" style="border-radius:24px" alt="Arpit Goswami — M.Tech CSE Researcher · Full-Stack Developer · AI & Game Developer" src="https://github.com/user-attachments/assets/4089a23d-47b5-42e6-9110-b3b29e7bf793" />
@@ -12,12 +7,16 @@
 
 ### Namaste 🙏
 
-<img align="right" width="220" alt="side image" src="https://github.com/user-attachments/assets/66a54c9c-aebd-4f55-9e57-3834470d3996" />
+<img width="100%" style="border-radius:24px" alt="side image" src="https://github.com/user-attachments/assets/66a54c9c-aebd-4f55-9e57-3834470d3996" />
 
 I'm [**Arpit Goswami**](https://arpitgoswami.me), an enthusiastic **M.Tech CSE researcher and full-stack developer** from India 🇮🇳<br>
+
 I work across **Go and Node.js backends**, **React/TypeScript frontends**, **PyTorch/Gymnasium research**, and **Godot/browser games**.<br>
+
 My purpose? **Building small, complete tools that people can actually use.** 🔥<br>
+
 **I love working in Open Source** ❤️<br>
+
 I'm a curious person who loves exploring new ideas and turning them into playable, clickable demos.
 
 I am very passionate about:
