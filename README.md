@@ -41,7 +41,7 @@ I am very passionate about:
 
 ### GitHub Stats 👨‍💻
 
-<p align="center">
+<p>
   <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=arpitgoswami&theme=tokyonight&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&border_radius=6" />
   <img height="150" alt="Streak stats" src="https://streak-stats.demolab.com/?user=arpitgoswami&theme=tokyonight&hide_border=true&border_radius=6" />
 </p>
