@@ -1,6 +1,6 @@
 <!-- Banner (your own image) -->
 <p align="center">
-  <img width="100%" style="border-radius:100px" alt="Arpit Goswami — M.Tech CSE Researcher · Full-Stack Developer · AI & Game Developer" src="https://github.com/user-attachments/assets/4089a23d-47b5-42e6-9110-b3b29e7bf793" />
+  <img width="100%" alt="Arpit Goswami — M.Tech CSE Researcher · Full-Stack Developer · AI & Game Developer" src="https://github.com/user-attachments/assets/4089a23d-47b5-42e6-9110-b3b29e7bf793" />
 </p>
 
 <h3 align="center">On a journey to build things that work, and ship them with live demos...</h3>
@@ -25,7 +25,7 @@ I am very passionate about:
 
 ### Skills 🌱
 
-<img width="100%" style="border-radius:24px" alt="side image" src="https://github.com/user-attachments/assets/66a54c9c-aebd-4f55-9e57-3834470d3996" />
+<img width="100%" alt="side image" src="https://github.com/user-attachments/assets/66a54c9c-aebd-4f55-9e57-3834470d3996" />
 
 ### Present Status
 
