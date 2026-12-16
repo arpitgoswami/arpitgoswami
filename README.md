@@ -57,12 +57,12 @@ I am very passionate about:
 
 <br>
 
-- 💹 **Mono Crypto App**: No-account crypto dashboard with live prices, 7-day charts, a Bitcoin block clock and a simulated trading bot. No build step. *(JavaScript)* · [Demo](https://arpitgoswami.github.io/mono-crypto-app/) · [Code](https://github.com/arpitgoswami/mono-crypto-app)
-- 🪼 **JellyKit**: 68 free browser tools for image, PDF, data, text and dev utilities. Runs fully in-browser. *(JavaScript)* · [Demo](https://arpitgoswami.github.io/free-jellykit/) · [Code](https://github.com/arpitgoswami/free-jellykit)
-- 🎮 **NES Core**: Independent open-source NES/Famicom emulator with an egui desktop UI and wgpu renderer. *(Rust · egui · wgpu)* · [Demo](https://arpitgoswami.github.io/nes-core/) · [Code](https://github.com/arpitgoswami/nes-core)
-- 🗜️ **Archive App**: Minimal cross-platform archive manager for Windows, macOS and Linux. *(Tauri 2 · TypeScript · Rust)* · [Code](https://github.com/arpitgoswami/archive-app)
-- 🏥 **Healthcare Triage**: RL environment for prioritising ER patients, built for the Meta PyTorch OpenEnv Hackathon. *(Python · PyTorch · Gymnasium)* · [Code](https://github.com/arpitgoswami/healthcare-triage)
-- 🧟 **Verdane**: Plants-vs-Zombies-style tower-defence game in the browser. *(JavaScript)* · [Play](https://arpitgoswami.github.io/verdane-game/) · [Code](https://github.com/arpitgoswami/verdane-game)
+* 💹 [Mono Crypto App](https://github.com/arpitgoswami/mono-crypto-app): Live crypto dashboard with charts and a simulated trading bot · [Demo](https://arpitgoswami.github.io/mono-crypto-app/)
+* 🪼 [JellyKit](https://github.com/arpitgoswami/free-jellykit): 68 free in-browser tools, no login or uploads · [Demo](https://arpitgoswami.github.io/free-jellykit/)
+* 🎮 [NES Core](https://github.com/arpitgoswami/nes-core): Open-source NES emulator in Rust · [Demo](https://arpitgoswami.github.io/nes-core/)
+* 🗜️ [Archive App](https://github.com/arpitgoswami/archive-app): Cross-platform archive manager built with Tauri
+* 🏥 [Healthcare Triage](https://github.com/arpitgoswami/healthcare-triage): RL environment for ER patient prioritisation
+* 🧟 [Verdane](https://github.com/arpitgoswami/verdane-game): Tower-defence game in the browser · [Play](https://arpitgoswami.github.io/verdane-game/)
 
 **Selected merged PRs**
 
@@ -80,11 +80,12 @@ I am very passionate about:
 - 🏥 Built an RL environment for the Meta PyTorch OpenEnv Hackathon
 - 🎮 Shipped an open-source NES emulator in Rust
 
+<br>
+
 <p align="center">
   <a href="https://arpitgoswami.me"><img alt="Website" src="https://img.shields.io/badge/Website-arpitgoswami.me-2ea043?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://github.com/arpitgoswami"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@arpitgoswami-181717?style=flat-square&logo=github"></a>
 </p>
 
 <p align="center"><b><a href="https://buymeacoffee.com/arpitgoswami">Support my work 😊</a></b></p>
-
 <p align="center"><sub>Got an idea, a bug, or a game prototype? Open an issue or say hi — I reply.</sub></p>
