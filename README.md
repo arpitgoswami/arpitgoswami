@@ -23,8 +23,6 @@ I am very passionate about:
 - AI, Reinforcement Learning 🤖 & LLM Agents 🧠
 - Game Development 🎮 & Creative Coding ✨
 
-<img width="100%" style="border-radius:24px" alt="side image" src="https://github.com/user-attachments/assets/66a54c9c-aebd-4f55-9e57-3834470d3996" />
-
 ### Present Status
 
 👉 Learning **LLMs & Agents**, **Federated Learning** and **Web3** 📚
@@ -41,17 +39,6 @@ I am very passionate about:
 
 `Update:` Shipped **JellyKit**, 68 free browser tools that run fully in-browser with no logins or uploads.
 
-### Recent Blog Posts
-
-<details>
-<summary>Show Blog posts</summary>
-
-<br>
-
-Coming soon. Check back at [arpitgoswami.me](https://arpitgoswami.me) 📝
-
-</details>
-
 ### GitHub Stats 👨‍💻
 
 <p align="center">
@@ -62,24 +49,7 @@ Coming soon. Check back at [arpitgoswami.me](https://arpitgoswami.me) 📝
 
 ### Skills 🌱
 
-<details>
-<summary>Show Skills</summary>
-
-<br>
-
-<p align="center">
-  <img alt="Tech stack" src="https://skillicons.dev/icons?i=go,ts,js,py,rust,c,cpp,java,react,nextjs,tailwind,nodejs,django,linux,gcp,digitalocean,pytorch,godot,unity,threejs,blender&perline=7" />
-</p>
-
-| Category | Tools |
-|---|---|
-| **Languages** | Go · TypeScript / JavaScript · Python · Rust · C / C++ / Java |
-| **Frontend** | React · Next.js · Tailwind CSS |
-| **Backend & infra** | Node.js · Django · REST APIs · Linux · Google Cloud · DigitalOcean |
-| **AI / research** | PyTorch · Gymnasium (RL) · Deep Learning · LLMs |
-| **Games & design** | Godot 4 · Unity · Three.js · Blender |
-
-</details>
+<img width="100%" style="border-radius:24px" alt="side image" src="https://github.com/user-attachments/assets/66a54c9c-aebd-4f55-9e57-3834470d3996" />
 
 ### My Projects & Open Source Contributions 🔥
 
@@ -121,17 +91,6 @@ Coming soon. Check back at [arpitgoswami.me](https://arpitgoswami.me) 📝
 - 🎮 Shipped an open-source NES emulator in Rust
 
 </details>
-
-<details>
-<summary>Show Testimonials</summary>
-
-<br>
-
-*Coming soon.*
-
-</details>
-
-<br>
 
 <p align="center">
   <a href="https://arpitgoswami.me"><img alt="Website" src="https://img.shields.io/badge/Website-arpitgoswami.me-2ea043?style=flat-square&logo=googlechrome&logoColor=white"></a>
