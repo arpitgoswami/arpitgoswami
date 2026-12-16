@@ -83,7 +83,7 @@ I am very passionate about:
 <br>
 
 <p align="center">
-  <a href="https://arpitgoswami.github.io/arpitgoswami/"><img alt="Website" src="https://img.shields.io/badge/Website-arpitgoswami.me-2ea043?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://arpitgoswami.github.io/arpitgoswami/"><img alt="Website" src="https://img.shields.io/badge/Website-arpitgoswami-2ea043?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://github.com/arpitgoswami"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@arpitgoswami-181717?style=flat-square&logo=github"></a>
 </p>
 
