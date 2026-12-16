@@ -23,6 +23,10 @@ I am very passionate about:
 - AI, Reinforcement Learning 🤖 & LLM Agents 🧠
 - Game Development 🎮 & Creative Coding ✨
 
+### Skills 🌱
+
+<img width="100%" style="border-radius:24px" alt="side image" src="https://github.com/user-attachments/assets/66a54c9c-aebd-4f55-9e57-3834470d3996" />
+
 ### Present Status
 
 👉 Learning **LLMs & Agents**, **Federated Learning** and **Web3** 📚
@@ -46,10 +50,6 @@ I am very passionate about:
   <img height="150" alt="Streak stats" src="https://streak-stats.demolab.com/?user=arpitgoswami&theme=tokyonight&hide_border=true&border_radius=6" />
 </p>
 
-### Skills 🌱
-
-<img width="100%" style="border-radius:24px" alt="side image" src="https://github.com/user-attachments/assets/66a54c9c-aebd-4f55-9e57-3834470d3996" />
-
 ### My Projects & Open Source Contributions 🔥
 
 <details>
@@ -57,7 +57,7 @@ I am very passionate about:
 
 <br>
 
-|- 💹 **Mono Crypto App**: No-account crypto dashboard with live prices, 7-day charts, a Bitcoin block clock and a simulated trading bot. No build step. *(JavaScript)* · [Demo](https://arpitgoswami.github.io/mono-crypto-app/) · [Code](https://github.com/arpitgoswami/mono-crypto-app)
+- 💹 **Mono Crypto App**: No-account crypto dashboard with live prices, 7-day charts, a Bitcoin block clock and a simulated trading bot. No build step. *(JavaScript)* · [Demo](https://arpitgoswami.github.io/mono-crypto-app/) · [Code](https://github.com/arpitgoswami/mono-crypto-app)
 - 🪼 **JellyKit**: 68 free browser tools for image, PDF, data, text and dev utilities. Runs fully in-browser. *(JavaScript)* · [Demo](https://arpitgoswami.github.io/free-jellykit/) · [Code](https://github.com/arpitgoswami/free-jellykit)
 - 🎮 **NES Core**: Independent open-source NES/Famicom emulator with an egui desktop UI and wgpu renderer. *(Rust · egui · wgpu)* · [Demo](https://arpitgoswami.github.io/nes-core/) · [Code](https://github.com/arpitgoswami/nes-core)
 - 🗜️ **Archive App**: Minimal cross-platform archive manager for Windows, macOS and Linux. *(Tauri 2 · TypeScript · Rust)* · [Code](https://github.com/arpitgoswami/archive-app)
