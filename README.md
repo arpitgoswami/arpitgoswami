@@ -7,7 +7,7 @@
 
 ### Namaste 🙏
 
-I'm [**Arpit Goswami**](https://arpitgoswami.me), an enthusiastic **M.Tech CSE researcher and full-stack developer** from India 🇮🇳<br>
+I'm [**Arpit Goswami**](https://arpitgoswami.github.io/arpitgoswami/), an enthusiastic **M.Tech CSE researcher and full-stack developer** from India 🇮🇳<br>
 
 I work across **Go and Node.js backends**, **React/TypeScript frontends**, **PyTorch/Gymnasium research**, and **Godot/browser games**.<br>
 
@@ -83,7 +83,7 @@ I am very passionate about:
 <br>
 
 <p align="center">
-  <a href="https://arpitgoswami.me"><img alt="Website" src="https://img.shields.io/badge/Website-arpitgoswami.me-2ea043?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://arpitgoswami.github.io/arpitgoswami/"><img alt="Website" src="https://img.shields.io/badge/Website-arpitgoswami.me-2ea043?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://github.com/arpitgoswami"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@arpitgoswami-181717?style=flat-square&logo=github"></a>
 </p>
 
