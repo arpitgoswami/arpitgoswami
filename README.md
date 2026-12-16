@@ -57,22 +57,18 @@ I am very passionate about:
 
 <br>
 
-| Project | What it is | Stack | Links |
-|---|---|---|---|
-| 💹 **Mono Crypto App** | No-account crypto dashboard: live prices, 7-day charts, Bitcoin block clock, simulated trading bot. No build step. | JavaScript | [Demo](https://arpitgoswami.github.io/mono-crypto-app/) · [Code](https://github.com/arpitgoswami/mono-crypto-app) |
-| 🪼 **JellyKit** | 68 free browser tools: image, PDF, data, text and dev utilities. Runs fully in-browser. | JavaScript | [Demo](https://arpitgoswami.github.io/free-jellykit/) · [Code](https://github.com/arpitgoswami/free-jellykit) |
-| 🎮 **NES Core** | Independent open-source NES/Famicom emulator with an egui desktop UI and wgpu renderer. | Rust · egui · wgpu | [Demo](https://arpitgoswami.github.io/nes-core/) · [Code](https://github.com/arpitgoswami/nes-core) |
-| 🗜️ **Archive App** | Minimal cross-platform archive manager for Windows, macOS and Linux. | Tauri 2 · TypeScript · Rust | [Code](https://github.com/arpitgoswami/archive-app) |
-| 🏥 **Healthcare Triage** | RL environment for prioritising ER patients. Built for the Meta PyTorch OpenEnv Hackathon. | Python · PyTorch · Gymnasium | [Code](https://github.com/arpitgoswami/healthcare-triage) |
-| 🧟 **Verdane** | Plants-vs-Zombies-style tower-defence game in the browser. | JavaScript | [Play](https://arpitgoswami.github.io/verdane-game/) · [Code](https://github.com/arpitgoswami/verdane-game) |
+|- 💹 **Mono Crypto App**: No-account crypto dashboard with live prices, 7-day charts, a Bitcoin block clock and a simulated trading bot. No build step. *(JavaScript)* · [Demo](https://arpitgoswami.github.io/mono-crypto-app/) · [Code](https://github.com/arpitgoswami/mono-crypto-app)
+- 🪼 **JellyKit**: 68 free browser tools for image, PDF, data, text and dev utilities. Runs fully in-browser. *(JavaScript)* · [Demo](https://arpitgoswami.github.io/free-jellykit/) · [Code](https://github.com/arpitgoswami/free-jellykit)
+- 🎮 **NES Core**: Independent open-source NES/Famicom emulator with an egui desktop UI and wgpu renderer. *(Rust · egui · wgpu)* · [Demo](https://arpitgoswami.github.io/nes-core/) · [Code](https://github.com/arpitgoswami/nes-core)
+- 🗜️ **Archive App**: Minimal cross-platform archive manager for Windows, macOS and Linux. *(Tauri 2 · TypeScript · Rust)* · [Code](https://github.com/arpitgoswami/archive-app)
+- 🏥 **Healthcare Triage**: RL environment for prioritising ER patients, built for the Meta PyTorch OpenEnv Hackathon. *(Python · PyTorch · Gymnasium)* · [Code](https://github.com/arpitgoswami/healthcare-triage)
+- 🧟 **Verdane**: Plants-vs-Zombies-style tower-defence game in the browser. *(JavaScript)* · [Play](https://arpitgoswami.github.io/verdane-game/) · [Code](https://github.com/arpitgoswami/verdane-game)
 
 **Selected merged PRs**
 
-| PR | What I did |
-|---|---|
-| [wow-checkthat #281](https://github.com/NullStatBonus/wow-checkthat/pull/281) | Added four read-only game-state probes to a WoW addon testing tool |
-| [env-saaf #572](https://github.com/abhi478jeetur-rgb/env-saaf/pull/572) | Fixed type validation so a default whose shape its type can't hold is rejected |
-| [flisk-cli #143](https://github.com/flisk-sh/flisk-cli/pull/143) | Documented the read-only tool count and guarded both counts with a test |
+- [wow-checkthat #281](https://github.com/NullStatBonus/wow-checkthat/pull/281): Added four read-only game-state probes to a WoW addon testing tool
+- [env-saaf #572](https://github.com/abhi478jeetur-rgb/env-saaf/pull/572): Fixed type validation so a default whose shape its type can't hold is rejected
+- [flisk-cli #143](https://github.com/flisk-sh/flisk-cli/pull/143): Documented the read-only tool count and guarded both counts with a test
 
 [All merged PRs →](https://github.com/search?q=author%3Aarpitgoswami+is%3Apr+is%3Amerged&type=pullrequests)
 
@@ -80,22 +76,15 @@ I am very passionate about:
 
 ### Achievements ⚡ & Testimonials 😇
 
-<details>
-<summary>Show Achievements</summary>
-
-<br>
-
 - 🔧 77+ merged pull requests across my own and external projects
 - 🏥 Built an RL environment for the Meta PyTorch OpenEnv Hackathon
 - 🎮 Shipped an open-source NES emulator in Rust
-
-</details>
 
 <p align="center">
   <a href="https://arpitgoswami.me"><img alt="Website" src="https://img.shields.io/badge/Website-arpitgoswami.me-2ea043?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://github.com/arpitgoswami"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@arpitgoswami-181717?style=flat-square&logo=github"></a>
 </p>
 
-<p align="center"><b><a href="https://github.com/sponsors/arpitgoswami">Support my work 😊</a></b></p>
+<p align="center"><b><a href="https://buymeacoffee.com/arpitgoswami">Support my work 😊</a></b></p>
 
 <p align="center"><sub>Got an idea, a bug, or a game prototype? Open an issue or say hi — I reply.</sub></p>
